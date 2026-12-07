@@ -51,7 +51,7 @@ bioc_version <- function(type = "release") {
   }, error = function(e) {
     NA
   })
-  if (!is.character(rl) && length(rl) > 79 || is.na(rl)) {
+  if (!is.character(rl) && length(rl) > 79 || (length(rl) == 1 && is.na(rl))) {
     return(NA)
   }
   type <- match.arg(type, c("release", "devel"))
