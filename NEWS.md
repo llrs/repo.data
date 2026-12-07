@@ -1,3 +1,8 @@
+# repo.data (development version)
+
+* `check_repos()` now is on pkgdown website.
+* `cran_doom(bioc =)` doesn't fail if Bioconductor is not accessible.
+
 # repo.data 0.2.6
 
 * Fix tests and code coverage
