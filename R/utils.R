@@ -266,11 +266,10 @@ repo_names <- function() {
 
 #' Checks repositories
 #'
-#' Check repositories in use and sets a default one if non is available
+#' Check repositories in use and sets a default one if non is available.
 #'
 #' @returns A character vector with the repositories
 #' @export
-#'
 #' @examples
 #' (check_repos())
 check_repos <- function() {
