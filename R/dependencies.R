@@ -100,8 +100,10 @@ package_dependencies <- function(packages = ".", which = "strong") {
   pkges_names <- unique(c(local_pkgs, packages[!is_local_pkg]))
   check_pkg_names(packages, NA)
 
-  ap <- tryCatch(available.packages(filters = c("CRAN", "duplicates"),
-                                    repos = check_repos()), warning = function(w) {
+  ap <- tryCatch(available.packages(
+    filters = c("CRAN", "duplicates"),
+    repos = check_repos()
+  ), warning = function(w) {
     NA
   }, error = function(e) {
     NA

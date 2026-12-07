@@ -10,7 +10,7 @@ check_repos()
 A character vector with the repositories
 }
 \description{
-Check repositories in use and sets a default one if non is available
+Check repositories in use and sets a default one if non is available.
 }
 \examples{
 (check_repos())
