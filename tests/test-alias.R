@@ -51,7 +51,6 @@ clean_cache()
 oldrepos <- setRepositories(name = repo.data:::repo_names())
 pkges <- c(pkges, "BioCor")
 if (all(pkges %in% rownames(available.packages()))) {
-
   st <- system.time(ba <- alias(pkges))
   repo.data:::no_internet(ba)
   stopifnot(colnames(ba) == alias_columns)

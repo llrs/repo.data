@@ -127,8 +127,10 @@ cran_help_cliques <- function(packages = NULL) {
     )
   }
   if (!is.null(packages)) {
-    ap <- tryCatch(available.packages(filters = c("CRAN", "duplicates"),
-                                      repos = check_repos()), warning = function(w) {
+    ap <- tryCatch(available.packages(
+      filters = c("CRAN", "duplicates"),
+      repos = check_repos()
+    ), warning = function(w) {
       NA
     })
     if (is_not_data(ap)) {
@@ -212,11 +214,15 @@ cran_help_cliques <- function(packages = NULL) {
 cran_help_pages_links_wo_deps <- function(packages = NULL) {
   check_pkg_names(packages, NA)
   ref_packages <- packages
-  ap <- tryCatch(available.packages(filters = c("CRAN", "duplicates"),
-                                    repos = check_repos()),
-                 warning = function(w) {
-    NA
-  })
+  ap <- tryCatch(
+    available.packages(
+      filters = c("CRAN", "duplicates"),
+      repos = check_repos()
+    ),
+    warning = function(w) {
+      NA
+    }
+  )
   if (is_not_data(ap)) {
     return(NA)
   }
