@@ -37,11 +37,12 @@ cran_doom <- function(which = "strong", bioc = FALSE) {
   if (isTRUE(bioc)) {
     bioc <- bioc_available()
     if (is_not_data(bioc)) {
-      return(NA)
+      warning("Without Bioconductor as it was not available.")
+    } else {
+      bioc$repo <- "Bioconductor"
+      columns <- intersect(colnames(bioc), colnames(db))
+      db_all <- rbind(db[, columns], bioc[, columns])
     }
-    bioc$repo <- "Bioconductor"
-    columns <- intersect(colnames(bioc), colnames(db))
-    db_all <- rbind(db[, columns], bioc[, columns])
   } else {
     db_all <- db
   }
