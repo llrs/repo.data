@@ -17,6 +17,9 @@
 bioc_cran_archived <- function(which = "strong") {
   fields_selected <- check_which(which)
   bioc <- bioc_available()
+  if (is.na(bioc)) {
+    return(NA)
+  }
   db <- save_state(c("CRAN's packages database" = "CRAN_db"), tools::CRAN_package_db())
   if (is_not_data(db)) {
     return(NA)
@@ -48,7 +51,7 @@ bioc_version <- function(type = "release") {
   }, error = function(e) {
     NA
   })
-  if (!is.character(rl) && length(rl) > 79) {
+  if (!is.character(rl) && length(rl) > 79 || is.na(rl)) {
     return(NA)
   }
   type <- match.arg(type, c("release", "devel"))
@@ -69,8 +72,11 @@ bioc_repos <- function(version = "release",
                        repos = c("/bioc", "/data/annotation", "/data/experiment", "/workflows", "/books")) {
   name_repos <- basename(repos)
   name_repos[1] <- "software"
-
-  urls <- paste0("https://bioconductor.org/packages/", bioc_version(version), repos)
+  version <- bioc_version(version)
+  if (is.na(version)) {
+    return(NA)
+  }
+  urls <- paste0("https://bioconductor.org/packages/", version, repos)
 
   url_repos <- urls
   names(url_repos) <- name_repos
@@ -80,6 +86,9 @@ bioc_repos <- function(version = "release",
 bioc_available <- function(version = "release",
                            repos = c("/bioc", "/data/annotation", "/data/experiment", "/workflows", "/books")) {
   url_repos <- bioc_repos(version, repos)
+  if (is.na(url_repos)) {
+    return(NA)
+  }
   opts <- options(available_packages_filters = c("CRAN", "duplicates"))
   on.exit(options(opts), add = TRUE)
   env <- paste0("bioc_available_", version)
