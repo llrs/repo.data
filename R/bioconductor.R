@@ -17,7 +17,7 @@
 bioc_cran_archived <- function(which = "strong") {
   fields_selected <- check_which(which)
   bioc <- bioc_available()
-  if (is.na(bioc)) {
+  if (length(bioc) == 1 && is.na(bioc)) {
     return(NA)
   }
   db <- save_state(c("CRAN's packages database" = "CRAN_db"), tools::CRAN_package_db())
@@ -86,7 +86,7 @@ bioc_repos <- function(version = "release",
 bioc_available <- function(version = "release",
                            repos = c("/bioc", "/data/annotation", "/data/experiment", "/workflows", "/books")) {
   url_repos <- bioc_repos(version, repos)
-  if (is.na(url_repos)) {
+  if (length(url_repos) == 1 && is.na(url_repos)) {
     return(NA)
   }
   opts <- options(available_packages_filters = c("CRAN", "duplicates"))
