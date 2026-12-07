@@ -132,3 +132,5 @@ Utilities for working with this package
 
 - [`clean_cache()`](https://repo.data.llrs.dev/reference/clean_cache.md)
   : Clean cache
+- [`check_repos()`](https://repo.data.llrs.dev/reference/check_repos.md)
+  : Checks repositories

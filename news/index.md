@@ -2,7 +2,13 @@
 
 ## repo.data (development version)
 
-## repo.data 0.2.4
+- [`check_repos()`](https://repo.data.llrs.dev/reference/check_repos.md)
+  now is on pkgdown website.
+- `cran_doom(bioc =)` doesn’t fail if Bioconductor is not accessible.
+
+## repo.data 0.2.6
+
+CRAN release: 2026-10-11
 
 - Fix tests and code coverage
 - Improve package handling for local packages

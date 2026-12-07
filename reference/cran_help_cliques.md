@@ -42,12 +42,12 @@ Other functions related to CRAN help pages:
 chc <- cran_help_cliques("BaseSet")
 #> Downloading and caching CRAN's packages xrefs for this session.
 #> Warning: Some packages are not currently available. Omitting packages:
-#> ‘bartMachineJARs’, ‘BEACH’, ‘clean’, ‘fontBitstreamVera’, ‘fontLiberation’, ‘free1way.docreg’, ‘GreedyExperimentalDesignJARs’, ‘hse’, ‘LifeInsuranceContracts’, ‘openNLPdata’, ‘RKEAjars’, ‘RMOAjars’, ‘ROI.plugin.cplex’, ‘ROI.plugin.glpk’, ‘ROI.plugin.ipop’, ‘ROI.plugin.symphony’, ‘rsparkling’, ‘RWekajars’, ‘Sejong’.
+#> ‘bartMachineJARs’, ‘BEACH’, ‘clean’, ‘fontBitstreamVera’, ‘fontLiberation’, ‘GreedyExperimentalDesignJARs’, ‘hse’, ‘LifeInsuranceContracts’, ‘openNLPdata’, ‘RKEAjars’, ‘RMOAjars’, ‘ROI.plugin.cplex’, ‘ROI.plugin.glpk’, ‘ROI.plugin.ipop’, ‘ROI.plugin.symphony’, ‘rsparkling’, ‘RWekajars’, ‘Sejong’.
 #> Downloading and caching base R's aliases for this session.
 #> Warning: Packages with targets not present in a OS:
 #> ‘base’, ‘grDevices’, ‘parallel’
 #> Warning: Some packages are not currently available. Omitting packages:
-#> ‘bartMachineJARs’, ‘BEACH’, ‘clean’, ‘fontBitstreamVera’, ‘fontLiberation’, ‘free1way.docreg’, ‘GreedyExperimentalDesignJARs’, ‘hse’, ‘LifeInsuranceContracts’, ‘openNLPdata’, ‘RKEAjars’, ‘RMOAjars’, ‘ROI.plugin.cplex’, ‘ROI.plugin.glpk’, ‘ROI.plugin.ipop’, ‘ROI.plugin.symphony’, ‘rsparkling’, ‘RWekajars’, ‘Sejong’.
+#> ‘bartMachineJARs’, ‘BEACH’, ‘clean’, ‘fontBitstreamVera’, ‘fontLiberation’, ‘GreedyExperimentalDesignJARs’, ‘hse’, ‘LifeInsuranceContracts’, ‘openNLPdata’, ‘RKEAjars’, ‘RMOAjars’, ‘ROI.plugin.cplex’, ‘ROI.plugin.glpk’, ‘ROI.plugin.ipop’, ‘ROI.plugin.symphony’, ‘rsparkling’, ‘RWekajars’, ‘Sejong’.
 #> Warning: Packages with targets not present in a OS:
 #> ‘sfsmisc’
 #> Warning: Some links are distinct depending on the OS.
@@ -56,7 +56,7 @@ if (!is.null(dim(chc))) {
   chc[chc$clique != 1L, ]
 }
 #>      from_pkg        from_Rd clique  to_pkg          to_Rd n
-#> 1999  BaseSet cardinality.Rd      2 BaseSet        size.Rd 1
-#> 2000  BaseSet        size.Rd      2 BaseSet cardinality.Rd 1
+#> 2002  BaseSet cardinality.Rd      2 BaseSet        size.Rd 1
+#> 2003  BaseSet        size.Rd      2 BaseSet cardinality.Rd 1
 # }
 ```

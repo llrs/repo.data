@@ -49,6 +49,7 @@ A data.frame with 8 columns:
 
 ``` r
 ci <- cran_issues()
+#> Warning: Duplicated IDs
 #> Warning: Correcting incorrect dates on Before
 if (!is.null(dim(ci))) {
   head(ci)

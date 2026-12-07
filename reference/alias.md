@@ -37,13 +37,14 @@ setRepositories(ind = c(1, 2), addURLs = "https://cran.r-project.org")
 # show repositories
 getOption("repos")
 #>                                          CRAN 
-#>                                      "@CRAN@" 
+#>                  "https://CRAN.R-project.org" 
 #>                                      BioCsoft 
-#> "https://bioconductor.org/packages/3.23/bioc" 
+#> "https://bioconductor.org/packages/3.24/bioc" 
 #>                                               
 #>                  "https://cran.r-project.org" 
 # \donttest{
 head(alias(c("ggplot2", "BiocCheck")))
+#> Warning: Packages found in multiple repositories‘a11yShiny’
 #>   Package   Source         Target
 #> 1 ggplot2 Coord.Rd          Coord
 #> 2 ggplot2 Coord.Rd CoordCartesian

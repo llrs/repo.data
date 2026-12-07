@@ -34,15 +34,17 @@ For CRAN's data source:
 ## Examples
 
 ``` r
+# \donttest{
 bca <- bioc_cran_archived()
 #> Downloading and caching packages available on Bioconductor for this session.
 #> Downloading and caching CRAN's packages database for this session.
 head(bca)
-#>                      Package Archived n
-#> 1 SingleMoleculeFootprinting       qs 1
-#> 2                  SpiecEasi   pulsar 1
-#> 3               adductomicsR smoother 1
-#> 4                      gatom    mwcsr 1
-#> 5                      iBBiG  biclust 1
-#> 6                     moanin      NMI 1
+#>      Package      Archived n
+#> 1      ChAMP          RPMM 1
+#> 2 CompCausal ManifoldOptim 1
+#> 3      ENmix          RPMM 1
+#> 4     EpiMix          RPMM 1
+#> 5       MEAT          RPMM 1
+#> 6  MethylMix          RPMM 1
+# }
 ```

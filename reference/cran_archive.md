@@ -48,9 +48,9 @@ Other meta info from CRAN:
 ## Examples
 
 ``` r
-if (FALSE) { # NROW(available.packages())
+if (FALSE) { # NROW(available.packages(repos = repo.data::check_repos()))
 # \donttest{
-ap <- available.packages()
+ap <- available.packages(repos = check_repos())
 if (NROW(ap)) {
   a_package <- rownames(ap)[startsWith(rownames(ap), "A")][2]
   ca <- cran_archive(a_package)

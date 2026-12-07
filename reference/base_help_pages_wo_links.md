@@ -30,8 +30,8 @@ head(bhwl)
 #> 1    base     S3method.Rd
 #> 2    base   Sys.getpid.Rd
 #> 3    base    Sys.sleep.Rd
-#> 4    base       append.Rd
-#> 5    base       asplit.Rd
-#> 6    base base-package.Rd
+#> 4    base base-package.Rd
+#> 5    base       callCC.Rd
+#> 6    base contributors.Rd
 # }
 ```

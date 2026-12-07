@@ -5,7 +5,7 @@ Explore the relationships between packages and repositories.
 ## Usage
 
 ``` r
-package_repos(packages = NULL, repos = getOption("repos"), which = "all")
+package_repos(packages = NULL, repos = check_repos(), which = "all")
 ```
 
 ## Arguments
@@ -51,6 +51,6 @@ Other utilities:
 ``` r
 pr <- package_repos("experDesign")
 head(pr)
-#>       Package Repository @CRAN@ Other Packages_deps Repos
-#> 1 experDesign     @CRAN@      6     0             6     1
+#>       Package Repository RSPM CRAN Other Packages_deps Repos
+#> 1 experDesign       CRAN    0    6     0             6     1
 ```

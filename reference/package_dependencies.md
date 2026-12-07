@@ -43,11 +43,11 @@ required would be enough.
 ``` r
 pd <- package_dependencies("ggeasy")
 head(pd)
-#>        Package    Type  Name Op Version
-#> 1           R6 Depends     R >=   4.1.0
-#> 2 RColorBrewer Depends     R >=   4.1.0
-#> 3           S7 Depends     R >=   4.1.0
-#> 4           S7 Imports utils >=    <NA>
-#> 5          cli Depends     R >=   4.1.0
-#> 6          cli Imports utils >=    <NA>
+#>        Package    Type    Name Op Version
+#> 1           R6 Depends       R >=   4.2.0
+#> 2 RColorBrewer Depends       R >=   4.2.0
+#> 3           S7 Depends       R >=   4.2.0
+#> 4           S7 Imports methods >=    <NA>
+#> 5           S7 Imports   utils >=    <NA>
+#> 6          cli Depends       R >=   4.2.0
 ```

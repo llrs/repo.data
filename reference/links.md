@@ -43,6 +43,7 @@ oldrepos <- getOption("repos")
 setRepositories(ind = c(1, 2), addURLs = "https://cran.r-project.org")
 # \donttest{
 head(links(c("ggplot2", "BiocCheck")))
+#> Warning: Packages found in multiple repositories: ‘a11yShiny’
 #>   Package   Source          Anchor         Target
 #> 1 ggplot2 Coord.Rd        =ggproto      ggproto()
 #> 2 ggplot2 Coord.Rd                         Layout

@@ -43,7 +43,7 @@ head(maintainers)
 #> 6        aanova          Ataher Ali <ataher.cu.ms@gmail.com>        User
 #>   maintainer_date packaged_date published_date           Name
 #> 1            <NA>    2026-05-27     2026-05-27 Jan Liebnitzky
-#> 2            <NA>    2026-09-08     2026-09-08    Hugh Graham
+#> 2            <NA>    2026-10-19     2026-10-19    Hugh Graham
 #> 3      2026-01-27    2026-01-27     2026-01-31       Jian Yen
 #> 4            <NA>    2023-02-28     2023-03-01   Martin Bladt
 #> 5            <NA>    2026-02-01     2026-02-01 Paul Rosenbaum

@@ -42,7 +42,7 @@ Other utilities:
 ``` r
 # \donttest{
 cs <- cran_snapshot(Sys.Date() - 2)
-#> Warning: There are 5 packages both archived and published
+#> Warning: There are 6 packages both archived and published
 #> This indicate manual CRAN intervention.
 head(cs)
 #> [1] NA

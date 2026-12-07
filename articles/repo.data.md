@@ -18,10 +18,10 @@ remain compatible with old versions of R and packages.
 pd <- package_dependencies("ggeasy")
 head(pd)
 #>   Package    Type    Name   Op Version
-#> 1     cli Depends       R   >=   4.1.0
+#> 1     cli Depends       R   >=   4.2.0
 #> 2     cli Imports   utils   >=    <NA>
-#> 3   cpp11 Depends       R   >=   4.1.0
-#> 4  ggeasy Depends       R   >=   4.1.0
+#> 3   cpp11 Depends       R   >=   4.2.0
+#> 4  ggeasy Depends       R   >=   4.2.0
 #> 5  ggeasy Imports ggplot2 <NA>    <NA>
 #> 6  ggeasy Imports   rlang   >=   1.1.7
 ```
@@ -106,12 +106,12 @@ head(cran_help_pages_wo_links(pkg))
 #> [1] NA
 head(cran_help_pages_not_linked(pkg))
 #> Warning: Some packages are not currently available. Omitting packages:
-#> 'bartMachineJARs', 'BEACH', 'clean', 'fontBitstreamVera', 'fontLiberation', 'free1way.docreg', 'GreedyExperimentalDesignJARs', 'hse', 'LifeInsuranceContracts', 'openNLPdata', 'RKEAjars', 'RMOAjars', 'ROI.plugin.cplex', 'ROI.plugin.glpk', 'ROI.plugin.ipop', 'ROI.plugin.symphony', 'rsparkling', 'RWekajars', 'Sejong'.
+#> 'bartMachineJARs', 'BEACH', 'clean', 'fontBitstreamVera', 'fontLiberation', 'GreedyExperimentalDesignJARs', 'hse', 'LifeInsuranceContracts', 'openNLPdata', 'RKEAjars', 'RMOAjars', 'ROI.plugin.cplex', 'ROI.plugin.glpk', 'ROI.plugin.ipop', 'ROI.plugin.symphony', 'rsparkling', 'RWekajars', 'Sejong'.
 #> Downloading and caching base R's aliases for this session.
 #> Warning: Packages with targets not present in a OS:
 #> 'base', 'grDevices', 'parallel'
 #> Warning: Some packages are not currently available. Omitting packages:
-#> 'bartMachineJARs', 'BEACH', 'clean', 'fontBitstreamVera', 'fontLiberation', 'free1way.docreg', 'GreedyExperimentalDesignJARs', 'hse', 'LifeInsuranceContracts', 'openNLPdata', 'RKEAjars', 'RMOAjars', 'ROI.plugin.cplex', 'ROI.plugin.glpk', 'ROI.plugin.ipop', 'ROI.plugin.symphony', 'rsparkling', 'RWekajars', 'Sejong'.
+#> 'bartMachineJARs', 'BEACH', 'clean', 'fontBitstreamVera', 'fontLiberation', 'GreedyExperimentalDesignJARs', 'hse', 'LifeInsuranceContracts', 'openNLPdata', 'RKEAjars', 'RMOAjars', 'ROI.plugin.cplex', 'ROI.plugin.glpk', 'ROI.plugin.ipop', 'ROI.plugin.symphony', 'rsparkling', 'RWekajars', 'Sejong'.
 #> Warning: Packages with targets not present in a OS:
 #> 'sfsmisc'
 #> Warning: Some links are distinct depending on the OS.
@@ -141,7 +141,7 @@ if (length(cliques) != 1L) {
 }
 #> 
 #>    1    2    3    4    5    6    7    8    9 
-#> 1627  188   36   15   13    7    4    1    1
+#> 1627  189   36   16   13    7    4    1    1
 ```
 
 If there is more than one length this would mean some pages not linked
@@ -154,6 +154,11 @@ is not on the strong dependency list.
 ``` r
 
 cran_help_pages_links_wo_deps(pkg)
+#> Warning in xj[i]: object length is not a multiple of subscript length
+#> Warning in xj[i]: object length is not a multiple of subscript length
+#> Warning in xj[i]: object length is not a multiple of subscript length
+#> Warning in xj[i]: object length is not a multiple of subscript length
+#> Warning in rows[i]: object length is not a multiple of subscript length
 #> [1] Package Source  Anchor  Target 
 #> <0 rows> (or 0-length row.names)
 ```
@@ -169,7 +174,7 @@ date you can use:
 ``` r
 
 cs <- cran_snapshot(as.Date("2020-01-31"))
-#> Warning: There are 5 packages both archived and published
+#> Warning: There are 6 packages both archived and published
 #> This indicate manual CRAN intervention.
 #> Downloading and caching CRAN's comments for this session.
 nrow(cs)
@@ -189,7 +194,7 @@ system?
 ``` r
 
 cran_session()
-#> [1] "2026-09-16 18:30:10 CEST"
+#> [1] "2026-12-03 03:40:07 CET"
 ```
 
 This uses the
@@ -239,14 +244,14 @@ if (length(cd) != 1L) {
 }
 ```
 
-| Package      | Deadline   | type   | repo | n_affected |
-|:-------------|:-----------|:-------|:-----|-----------:|
-| mlr          | 2026-09-20 | direct | CRAN |          1 |
-| pdp          | 2026-09-20 | direct | CRAN |          1 |
-| autosync     | 2026-09-27 | direct | CRAN |          2 |
-| BeeBDC       | 2026-09-27 | direct | CRAN |          2 |
-| reqres       | 2026-09-27 | direct | CRAN |          2 |
-| arcgislayers | 2026-09-27 | direct | CRAN |          1 |
+| Package       | Deadline   | type   | repo | n_affected |
+|:--------------|:-----------|:-------|:-----|-----------:|
+| FAIRmaterials | 2026-12-07 | direct | CRAN |          4 |
+| ridigbio      | 2026-12-07 | direct | CRAN |          4 |
+| bayclumpr     | 2026-12-07 | direct | CRAN |          2 |
+| carts         | 2026-12-07 | direct | CRAN |          2 |
+| causalWins    | 2026-12-07 | direct | CRAN |          2 |
+| ems           | 2026-12-07 | direct | CRAN |          2 |
 
 There are website dedicated to track those and provide information about
 new version submissions to CRAN to fix those. I participate on the
@@ -264,13 +269,13 @@ For reproducibility here is the session info:
 ``` r
 
 sessionInfo()
-#> R Under development (unstable) (2026-09-18 r90566)
+#> R Under development (unstable) (2026-12-05 r91033)
 #> Platform: x86_64-pc-linux-gnu
-#> Running under: Ubuntu 24.04.5 LTS
+#> Running under: Ubuntu 26.04.1 LTS
 #> 
 #> Matrix products: default
 #> BLAS:   /usr/lib/x86_64-linux-gnu/openblas-pthread/libblas.so.3 
-#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.26.so;  LAPACK version 3.12.0
+#> LAPACK: /usr/lib/x86_64-linux-gnu/openblas-pthread/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
 #> 
 #> locale:
 #>  [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
@@ -285,16 +290,16 @@ sessionInfo()
 #> [1] stats     graphics  grDevices utils     datasets  methods   base     
 #> 
 #> other attached packages:
-#> [1] repo.data_0.2.4.9000
+#> [1] repo.data_0.2.6.9000
 #> 
 #> loaded via a namespace (and not attached):
-#>  [1] cli_3.6.6         knitr_1.52        rlang_1.3.0       xfun_0.61        
-#>  [5] otel_0.2.0        rversions_3.0.0   textshaping_1.0.5 jsonlite_2.0.0   
-#>  [9] litedown_0.11     markdown_2.0      htmltools_0.5.9   ragg_1.5.2       
-#> [13] sass_0.4.10       rmarkdown_2.32    evaluate_1.0.5    jquerylib_0.1.4  
+#>  [1] cli_3.6.6         knitr_1.52        rlang_1.3.0       xfun_0.63        
+#>  [5] otel_0.3.0        rversions_3.0.0   textshaping_1.1.0 jsonlite_2.0.0   
+#>  [9] litedown_1.0      markdown_2.1      htmltools_0.5.9   ragg_1.5.2       
+#> [13] sass_0.5.0        rmarkdown_2.32    evaluate_1.0.5    jquerylib_0.1.4  
 #> [17] fastmap_1.2.0     yaml_2.3.12       lifecycle_1.0.5   compiler_4.7.0   
-#> [21] igraph_2.3.3      fs_2.1.0          pkgconfig_2.0.3   systemfonts_1.3.2
-#> [25] digest_0.6.39     R6_2.6.1          curl_8.0.0        commonmark_2.0.0 
-#> [29] magrittr_2.0.5    bslib_0.12.0      tools_4.7.0       pkgdown_2.2.1    
-#> [33] cachem_1.1.0      desc_1.4.3
+#> [21] igraph_2.3.4      fs_2.1.0          pkgconfig_2.0.3   systemfonts_1.3.5
+#> [25] digest_0.6.39     R6_2.6.1          curl_8.2.0        magrittr_2.0.5   
+#> [29] bslib_0.12.0      tools_4.7.0       pkgdown_2.2.1     cachem_1.1.0     
+#> [33] desc_1.4.3
 ```

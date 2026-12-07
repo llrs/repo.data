@@ -43,5 +43,5 @@ ip <- data.frame(Package = c("A3", "AER"), Version = c("1.0.0", "1.2-15"))
 cran_date(ip)
 #> [1] "2025-06-18 13:10:07 CEST"
 cran_session()
-#> [1] "2026-09-16 18:30:10 CEST"
+#> [1] "2026-12-07 05:00:09 CET"
 ```
